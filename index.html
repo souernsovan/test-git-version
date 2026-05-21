@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navbar and Banner</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    /* Navbar */
+    .navbar {
+      width: 100%;
+      background: #111827;
+      color: white;
+      padding: 16px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #22c55e;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      transition: 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: #22c55e;
+    }
+
+    .login-btn {
+      background: #22c55e;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Banner */
+    .banner {
+      width: 100%;
+      min-height: 420px;
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("banner.jpg");
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      padding: 60px 40px;
+      color: white;
+    }
+
+    .banner-content {
+      max-width: 600px;
+    }
+
+    .banner-content h1 {
+      font-size: 48px;
+      margin-bottom: 16px;
+    }
+
+    .banner-content p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .banner-btn {
+      display: inline-block;
+      background: #22c55e;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .navbar {
+        padding: 16px 20px;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .banner {
+        min-height: 320px;
+        padding: 40px 20px;
+        text-align: center;
+        justify-content: center;
+      }
+
+      .banner-content h1 {
+        font-size: 32px;
+      }
+
+      .banner-content p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">ScoreGoal</div>
+
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Matches</a></li>
+      <li><a href="#">Analysis</a></li>
+      <li><a href="#">Standings</a></li>
+      <li><a href="#">News</a></li>
+    </ul>
+
+    <a href="#" class="login-btn">Login</a>
+  </nav>
+
+  <!-- Banner -->
+  <section class="banner">
+    <div class="banner-content">
+      <h1>Live Football Scores</h1>
+      <p>
+        Get real-time match updates, standings, football news, and match analysis all in one place.
+      </p>
+      <a href="#" class="banner-btn">View Matches</a>
+    </div>
+  </section>
+
+</body>
+</html>
